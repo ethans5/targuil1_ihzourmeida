@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.npz
+*.zip
+outputs/matrices/*.npz
+outputs/matrices/*.zip
+data/
+
+
